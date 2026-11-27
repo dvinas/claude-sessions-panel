@@ -4,6 +4,12 @@ A VS Code panel that shows a card for each open (not archived) Claude Code sessi
 
 Requirements: macOS, and the Claude Code VS Code extension.
 
+![The Claude Sessions panel](docs/panel.png)
+
+The panel next to the terminal:
+
+![The panel beside the terminal](docs/panel-with-terminal.png)
+
 ## Install
 
 1. Get `claude-sessions-panel-0.1.0.vsix` from the [releases](https://github.com/dvinas/claude-sessions-panel/releases), or build it: run `npx @vscode/vsce package` in this folder.

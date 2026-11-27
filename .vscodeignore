@@ -1,2 +1,3 @@
 *.vsix
 .gitignore
+docs/**

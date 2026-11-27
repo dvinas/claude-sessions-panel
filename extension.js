@@ -283,10 +283,10 @@ const HTML = `<!doctype html><html><head><meta charset="utf-8"><style>
   .card.stale { border-color: #6e3a3d; opacity: .75; }
   .clock { width: 11px; height: 11px; vertical-align: -1px; margin: 0 2px 0 6px; }
   .card.dragging { opacity: .35; }
-  .title { font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 4;
+  .title { flex-shrink: 0; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 4;
            -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
-  .age { color: var(--vscode-descriptionForeground); }
-  .prs { display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
+  .age { flex-shrink: 0; color: var(--vscode-descriptionForeground); }
+  .prs { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
   .pr { color: var(--vscode-textLink-foreground); text-decoration: none; width: fit-content; }
   .pr:hover { text-decoration: underline; }
   .msg { color: var(--vscode-descriptionForeground); }
