@@ -1,0 +1,48 @@
+{
+  "name": "claude-sessions-panel",
+  "displayName": "Claude Sessions",
+  "description": "Panel view of open Claude Code sessions in this workspace, with status, age and PR numbers.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dvinas/claude-sessions-panel.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "claudeSessions",
+          "title": "Claude Sessions",
+          "icon": "$(comment-discussion)"
+        }
+      ]
+    },
+    "views": {
+      "claudeSessions": [
+        {
+          "type": "webview",
+          "id": "claudeSessions.view",
+          "name": "Sessions"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "claudeSessions.installHooks",
+        "title": "Install Attention Hooks",
+        "category": "Claude Sessions"
+      },
+      {
+        "command": "claudeSessions.uninstallHooks",
+        "title": "Uninstall Attention Hooks",
+        "category": "Claude Sessions"
+      }
+    ]
+  }
+}
