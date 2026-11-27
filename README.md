@@ -12,7 +12,7 @@ The panel next to the terminal:
 
 ## Install
 
-1. Get `claude-sessions-panel-0.1.0.vsix` from the [releases](https://github.com/dvinas/claude-sessions-panel/releases), or build it: run `npx @vscode/vsce package` in this folder.
+1. Get `claude-sessions-panel-1.0.0.vsix` from the [releases](https://github.com/dvinas/claude-sessions-panel/releases), or build it: run `npx @vscode/vsce package` in this folder.
    In VS Code, run **Extensions: Install from VSIX…** and select the file.
 2. Run **Claude Sessions: Install Attention Hooks**. This step makes red borders work for sessions that wait on a prompt.
 3. Restart your Claude sessions, or reload the window, so that they load the hooks.

@@ -2,7 +2,7 @@
   "name": "claude-sessions-panel",
   "displayName": "Claude Sessions",
   "description": "Panel view of open Claude Code sessions in this workspace, with status, age and PR numbers.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "publisher": "local",
   "license": "MIT",
   "repository": {
